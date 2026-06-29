@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+database.db
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
