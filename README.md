@@ -14,7 +14,7 @@ A secure banking web application built using **Python, Streamlit, SQLite, and Ma
 - 🤖 Machine Learning Fraud Detection
 - 🔒 URL Validation for Suspicious Websites
 - 📈 Transaction Graphs
-- 🧪 Selenium Functional Testing
+- 🧪 Selenium Functional Testings
 
 ---
 
